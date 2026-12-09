@@ -1,0 +1,21 @@
+<Esotericas><List>
+
+	<Esoterica Name="ciyuan_Dan_increase">
+		<DisplayName>墨小仙的丹方随笔</DisplayName>
+		<StarLevel>0</StarLevel>
+		<Difficulty>2</Difficulty>
+		<Desc>记载散修墨小仙随手搓出来的丹方的笔记。</Desc>
+		<Hide>0</Hide>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Dan</Type>
+		<Exp>500</Exp>
+		<EffectDesc>习得 丹方：\n金仙丹\n清灵丹\n五维数据up丹</EffectDesc>
+		<Dans>
+			<li>Dan_Lingboost</li>
+			<li>Dan_Qingling</li>
+			<li>Dan_wuweiup</li>
+		</Dans>
+	</Esoterica>
+	
+</List></Esotericas>

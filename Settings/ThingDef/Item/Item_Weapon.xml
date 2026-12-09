@@ -1,0 +1,44 @@
+<ThingDefs><List>
+    <ThingDef Type="Item" Name="Item_duangdada">
+		<ThingName>哒哒哒哒哒</ThingName>
+		<MaxStack>1</MaxStack>
+		<TexPath>Spr\duangdada.png</TexPath>
+		<Desc>太一门的在世仙人飞升后穿越次元位面，在异世界游历时得到的武器仿品。因其在攻击时会发出哒哒哒的声音故而得名。虽然质量不远如真品，但仍有不俗的威力。</Desc>	
+		<Beauty>12</Beauty>	
+		<Rate>12</Rate>
+		<Quality>100</Quality>
+		<ElementKind>None</ElementKind>
+		
+		<Flammability>
+			<Flammability>0</Flammability>
+		</Flammability>
+		<Item Lable="Weapon">
+		<NotRandom>1</NotRandom>		
+		<BeMade>
+			<WorkToMake>1</WorkToMake>
+			<CostItems>
+				<Item name = "Item_LingStone" count = "25"/>
+			</CostItems>
+		</BeMade>
+		<Equip>
+			<Damage>100</Damage>
+			<AttackSpeed>50</AttackSpeed>
+			<AttackRange>50</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.35"/>
+				<li PartKind="Flesh" Name="Puncture" Rate="0.35"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.5"/>
+			</AtkDamage>
+			<AttackSkill>DamageSkill_duangdada</AttackSkill>
+			<AtkAnis>
+				<li Name="duangdada" HitPoint="3"/>
+			</AtkAnis>
+		
+			<ModPath>Mod/Prop/Weapon/weapon_gong1</ModPath>
+		</Equip>
+			<FabaoSuffix>哒</FabaoSuffix>			
+		</Item>
+	
+	</ThingDef>
+	
+</List></ThingDefs>

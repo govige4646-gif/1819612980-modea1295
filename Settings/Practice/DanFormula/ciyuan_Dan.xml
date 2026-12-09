@@ -1,0 +1,30 @@
+<!--丹炉丹方：需求等级、成功率、产量数量-->
+<DanFormulas><List>
+
+<!--金仙丹-->
+	<Dan Name="Dan_Lingboost">
+		<Normal>0</Normal>
+		<ItemName>Item_Dan_Lingboost</ItemName>
+		<Level>1</Level>
+		<SuccessRate>-0.01</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+<!--清灵丹-->
+	<Dan Name="Dan_Qingling">
+		<Normal>0</Normal>
+		<ItemName>Item_Dan_Qingling</ItemName>
+		<Level>1</Level>
+		<SuccessRate>-0.01</SuccessRate>
+		<Count>10</Count>
+	</Dan>
+	
+<!--五维数据up丹-->
+	<Dan Name="Dan_wuweiup">
+		<Normal>0</Normal>
+		<ItemName>Item_Dan_wuweiup</ItemName>
+		<Level>1</Level>
+		<SuccessRate>-0.01</SuccessRate>
+		<Count>10</Count>
+	</Dan>
+</List></DanFormulas>

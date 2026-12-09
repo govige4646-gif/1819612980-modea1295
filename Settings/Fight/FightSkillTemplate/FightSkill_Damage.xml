@@ -1,0 +1,71 @@
+<FightSkills><List>
+	<Skill Name="TDamageSkill"><!--伤害技能基础模板 --> 
+		<DisplayName>伤害技能</DisplayName>
+		<IsTemplate>1</IsTemplate>
+		<Kind>Damage</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1.5</SingTime>
+		<CD>15</CD>
+		<LingCost>100</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>50</Value>
+		<TargetCamp>Enemy</TargetCamp>
+	</Skill>
+	
+	
+	
+	<Skill Name="DamageSkill_duangdada">
+		<DisplayName>哒哒哒激光</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<ShowInUI>0</ShowInUI>
+		<SingTime>0</SingTime>
+		<CD>0</CD>
+		<LingCost>0</LingCost>
+		<SingAni>duangdada</SingAni>
+		<CastAni>duangdada</CastAni>
+		<Value>5</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		
+		<Shape>Missile</Shape>
+		<SelectType>Target</SelectType>
+		<MissileEffect>20</MissileEffect>
+		<HitEffect>61</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+		</Missile>
+	</Skill>
+	
+	
+	
+	
+	
+	<Skill Name="DamageSkill_Teach"><!--伤害技能基础模板 --> 
+		<DisplayName>教学技能</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>10</CD>
+		<LingCost>0</LingCost>
+		<SingAni>shentong3</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>15</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		
+		<Shape>Missile</Shape>
+		<SelectType>AllNpc</SelectType>
+		<MissileEffect>30</MissileEffect>
+		<HitEffect>51</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>1</p1>
+			<p2>0.3</p2>
+			<p3>1</p3>
+			<p4>0</p4>
+		</Missile>
+	</Skill>
+</List></FightSkills>

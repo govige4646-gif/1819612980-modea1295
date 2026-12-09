@@ -1,0 +1,62 @@
+<Esotericas><List>
+
+	<Esoterica Name="taiyimibao">
+		<DisplayName>太一秘宝</DisplayName>
+		<Desc>太一门古籍中所记载的秘宝典籍。</Desc>
+		<Hide>0</Hide>
+		<Element>None</Element>
+		<GLevel>Qi</GLevel>
+		<Type>None</Type>
+		<Exp>500</Exp>
+		<EffectDesc>解锁太一门所有秘宝炼制方法。</EffectDesc>
+		<Fabaos>
+			<li>MiBaoFormula_ZhuXianJian</li>
+			<li>MiBaoFormula_LuXianJian</li>
+			<li>MiBaoFormula_XianXianJian</li>
+			<li>MiBaoFormula_JueXianJian</li>
+			
+			<li>MiBaoFormula_WuDuZhuXianSword</li>
+			<li>MiBaoFormula_DaiShenZhu</li>
+			<li>MiBaoFormula_ShiErShaShenMoLingSha</li>
+			
+			<li>MiBaoFormula_JiuTianYuanYangChi</li>
+			<li>MiBaoFormula_WuqiLeiFu</li>
+			
+			<li>MiBaoFormula_JinLianShenZuo</li>
+			<li>MiBaoFormula_YuanShenXinJian</li>
+			<li>MiBaoFormula_MuFabao</li>
+			
+			<li>MiBaoFormula_TianLangDing</li>
+			<li>MiBaoFormula_TianMoHuaXueShenDao</li>
+			<li>MiBaoFormula_YinHunZhu</li>
+			
+			<li>MiBaoFormula_XiXingShenSuo</li>
+			<li>MiBaoFormula_TunLingShenJian</li>
+			
+			<li>MiBaoFormula_JinFabao</li>
+			
+			<li>MiBaoFormula_ShuiFabao</li>
+			
+			<li>MiBaoFormula_LongXinYinYangGui</li>
+			
+			<li>MiBaoFormula_TaiYiFenGuangJian</li>
+			
+			<li>MiBaoFormula_TianShu</li>
+			<li>MiBaoFormula_TianXuan</li>
+			<li>MiBaoFormula_TianJi</li>
+			<li>MiBaoFormula_TianQuan</li>
+			<li>MiBaoFormula_YuHeng</li>
+			<li>MiBaoFormula_KaiYang</li>
+			<li>MiBaoFormula_YaoGuang</li>
+			<li>MiBaoFormula_KuiHuaShenJian</li>
+			<li>MiBaoFormula_BaiLingZhanXianSword</li>
+			<li>MiBaoFormula_TuFabao</li>
+			<li>MiBaoFormula_QiJueShenZhen</li>
+			<li>MiBaoFormula_ShenNongDing</li>
+			<li>MiBaoFormula_HuoFabao</li>
+			<li>MiBaoFormula_QingNingFeiYu</li>
+			
+		</Fabaos>
+	</Esoterica>
+
+</List></Esotericas>

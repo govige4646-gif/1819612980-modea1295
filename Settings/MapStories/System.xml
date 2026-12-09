@@ -1,0 +1,169 @@
+﻿<Stories><List>	
+<!--系统使用，不能修改-->
+	<Story Name="Story_Item_zhenpai" Parent="BaseFillingStory">
+		<DisplayName>镇派秘籍</DisplayName>
+		<Desc>盒子上贴着一张太一门的封印符。</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			
+			<li>
+				<Display>打开</Display>
+				<OKResult>
+				<![CDATA[
+				story:RemoveBindItem();
+				me:AddMsg("[NAME]把盒子往地上一摔，只听咔嚓一声，里边散落出六本沾满血迹的手抄本，每本的最下方都有一行小字：x年x月x日砍死xx派弟子/长老搜魂而来。");
+				me:DropEsoteric("taiyidandian");
+				me:DropEsoteric("taiyidoufa");
+				me:DropEsoteric("taiyishentong");
+				me:DropEsoteric("taiyifuluji");
+				me:DropEsoteric("taiyimibao");
+				me:DropEsoteric("taiyi_Zhen");
+				]]>		
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Story_Item_shijieditu" Parent="BaseFillingStory">
+		<DisplayName>世界地图</DisplayName>
+		<Desc>盒子上贴着一张太一门的封印符。</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			
+			<li>
+				<Display>打开</Display>
+				<OKResult>
+				<![CDATA[
+                story:RemoveBindItem();				
+				me:AddMsg("[NAME]把盒子往地上一摔，只听咔嚓一声，里边散落出一本沾满血迹的地图册。");
+				me:DropEsoteric("shijieditu");
+				]]>		
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Story_Item_jianzhudaquan" Parent="BaseFillingStory">
+		<DisplayName>建筑大全</DisplayName>
+		<Desc>盒子上贴着一张太一门的封印符。</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			
+			<li>
+				<Display>打开</Display>
+				<OKResult>
+				<![CDATA[
+                story:RemoveBindItem();				
+				me:AddMsg("[NAME]把盒子往地上一摔，只听咔嚓一声，里边散落出一本土木工程专业课本。");
+				me:DropEsoteric("jianzhudaquan");
+				]]>		
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Story_Item_taiyishengdian" Parent="BaseFillingStory">
+		<DisplayName>太一圣典</DisplayName>
+		<Desc>盒子上纂刻着太一门历代仙人之名。</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			
+			<li>
+				<Display>打开</Display>
+				<OKResult>
+				<![CDATA[
+                story:RemoveBindItem();				
+				me:AddMsg("[NAME]小心翼翼的打开宝匣，一道刺眼的血色光芒闪出，片刻后发现匣子内存放着三册秘籍。");
+				me:DropEsoteric("taiyishengdian_Modifier");
+				me:DropEsoteric("taiyishengdian_Magic");
+				me:DropEsoteric("taiyishengdian_FenShen");
+				]]>		
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Story_Item_benyuanzhenfa000" Parent="BaseFillingStory">
+		<DisplayName>本源真法</DisplayName>
+		<Desc>盒子上纂刻着太一门历代仙人之名。</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			
+			<li>
+				<Display>打开</Display>
+				<OKResult>
+				<![CDATA[
+                story:RemoveBindItem();				
+				me:AddMsg("[NAME]小心翼翼的打开宝匣，一股磅礴的天道灵气迎面而来，当中秘籍绽放五彩光华。");
+				me:DropEsoteric("Esoterica_LingZhi_MiFa_Ling_Jin");
+				me:DropEsoteric("Esoterica_LingZhi_MiFa_Ling_Mu");
+				me:DropEsoteric("Esoterica_LingZhi_MiFa_Ling_Shui");
+				me:DropEsoteric("Esoterica_LingZhi_MiFa_Ling_Huo");
+				me:DropEsoteric("Esoterica_LingZhi_MiFa_Ling_Tu");
+				]]>		
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Story_Item_niyuanzhenfa000" Parent="BaseFillingStory">
+		<DisplayName>逆源真法</DisplayName>
+		<Desc>盒子上纂刻着太一门历代仙人之名。</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			
+			<li>
+				<Display>打开</Display>
+				<OKResult>
+				<![CDATA[
+                story:RemoveBindItem();				
+				me:AddMsg("[NAME]小心翼翼的打开宝匣，一股磅礴的天道煞气迎面而来，当中秘籍绽放混沌光华。");
+				me:DropEsoteric("Esoterica_LingZhi_MiFa_Sha_Jin");
+				me:DropEsoteric("Esoterica_LingZhi_MiFa_Sha_Mu");
+				me:DropEsoteric("Esoterica_LingZhi_MiFa_Sha_Shui");
+				me:DropEsoteric("Esoterica_LingZhi_MiFa_Sha_Huo");
+				me:DropEsoteric("Esoterica_LingZhi_MiFa_Sha_Tu");
+				]]>		
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Story_Item_Cloudspace" Parent="BaseFillingStory">
+		<DisplayName>克劳德斯贝斯</DisplayName>
+		<Desc>盒子上刻着几个小字：墨校长赠与太一掌门，以此纪念两方友谊长存。</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>打开</Display>
+				<OKResult>
+				<![CDATA[
+                story:RemoveBindItem();				
+				me:AddMsg("[NAME]把手覆在盒子顶部，一连串金属摩擦的声音过后，顶部缓缓升起。");
+				me:DropEsoteric("ciyuan_Dan_increase");
+				me:DropEsoteric("soilchange_increase");
+				me:DropAwardItem("Item_woodbox",1);
+				]]>		
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Story_Item_woodbox" Parent="BaseFillingStory">
+		<DisplayName>小木盒</DisplayName>
+		<Desc>表面看起来连锁都没有。</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>打开</Display>
+				<OKResult>
+				<![CDATA[
+                story:RemoveBindItem();				
+				me:AddMsg("[NAME]很容易就打开了小木盒。");
+				me:DropAwardItem("Item_circleprotect", 1, nil, -1, 1);
+				]]>		
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+</List></Stories>

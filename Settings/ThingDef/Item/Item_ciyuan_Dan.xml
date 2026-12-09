@@ -1,0 +1,128 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="Item_Dan_Lingboost" Parent="DanBase">
+		<MaxStack>1</MaxStack>
+		<ThingName>金仙丹</ThingName>
+		<TexPath>res\Sprs\object\object_tianjiezhixi</TexPath>
+		<Desc>永久增加灵气上限8888，只能服用一次。是散修墨小仙某天觉得养工具人太累了搓出来的丹药。</Desc>	
+		<Rate>7</Rate>	
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>Dan_Lingboost</Modifier>
+				<Fesistance>0</Fesistance>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>300</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LingStone" count = "5"/>
+					<Item name = "Item_Cinnabar" count = "10"/>
+					<Item name = "Item_RedGinseng" count = "1"/>
+					<Item name = "Item_PurpleGanodermaLucidum" count = "1"/>
+					<Item name = "Item_EarthEssence" count = "1"/>	
+					<Item name = "Item_EarthEssence1" count = "1"/>						
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value> 
+		</Element>
+		<Light>
+			<Value>50</Value>
+			<Failing>0.6</Failing>
+			<FailRadius>1</FailRadius>
+			<Radius>3</Radius>
+			<Color>F1FF00FF</Color>
+		</Light>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_Qingling" Parent="DanBase">
+		<MaxStack>100</MaxStack>
+		<ThingName>清灵丹</ThingName>
+		<TexPath>res\Sprs\object\object_PINGdanyao04</TexPath>
+		<Desc>三天时间内提高100点心境，并保持不下降。是散修墨小仙某天觉得养工具人太累了搓出来的丹药。</Desc>	
+		<Rate>7</Rate>	
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>Dan_Qingling</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>300</WorkToMake>
+				<CostItems>
+					<Item name = "Item_SilverGrit" count = "10"/>
+					<Item name = "Item_Healroot" count = "100"/>
+					<Item name = "Item_Mint" count = "100"/>
+					<Item name = "Item_MagicHerb" count = "100"/>
+					<Item name = "Item_Dan_CalmDown" count = "10"/>					
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value> 
+		</Element>
+		<Light>
+			<Value>50</Value>
+			<Failing>0.6</Failing>
+			<FailRadius>1</FailRadius>
+			<Radius>3</Radius>
+			<Color>0082ACFF</Color>
+		</Light>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_wuweiup" Parent="DanBase">
+		<MaxStack>100</MaxStack>
+		<ThingName>五维数据up丹</ThingName>
+		<TexPath>res\Sprs\object\object_PINGdanyao04</TexPath>
+		<Desc>首付5年寿命，获得六边形战士体验卡三天，后还需补尾款5年寿命。是散修墨小仙某天觉得养工具人太累了搓出来的丹药。</Desc>	
+		<Rate>7</Rate>	
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>Dan_wuweiup</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>300</WorkToMake>
+				<CostItems>
+					<Item name = "Item_CopperGrit" count = "10"/>
+					<Item name = "Item_Ginkgo" count = "10"/>
+					<Item name = "Item_Healroot" count = "100"/>
+					<Item name = "Item_Ginseng" count = "100"/>
+					<Item name = "Item_GanodermaLucidum" count = "100"/>
+					<Item name = "Item_LifeStream" count = "1"/>				
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value> 
+		</Element>
+		<Light>
+			<Value>50</Value>
+			<Failing>0.6</Failing>
+			<FailRadius>1</FailRadius>
+			<Radius>3</Radius>
+			<Color>0082ACFF</Color>
+		</Light>
+	</ThingDef>
+</List></ThingDefs>

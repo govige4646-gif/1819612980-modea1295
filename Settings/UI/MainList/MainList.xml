@@ -1,0 +1,6 @@
+﻿<MainList><List>
+	<Data Kind="Builds"	Type="门派" Unlock="4"  CMDType="Build" Name="Building_baohe1"/>
+	<Data Kind="Builds" Type="区域" Unlock="4"  CMDType="Build" Name="FillLingSoil"/>
+	<Data Kind="Builds" Type="区域" Unlock="4"  CMDType="Build" Name="FillLingWater"/>
+	<Data Kind="Builds" Type="区域" Unlock="4"  CMDType="Build" Name="FillDepthWater"/>
+</List></MainList>

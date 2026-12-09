@@ -1,0 +1,20 @@
+<Esotericas><List>
+
+	<Esoterica Name="soilchange_increase">
+		<DisplayName>墨小仙的养花随笔</DisplayName>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>记载散修墨小仙随手搓出来的养花心得的笔记。</Desc>
+		<Hide>0</Hide>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Exp>0</Exp>
+		<EffectDesc>[size=10][color=#D06508]解锁：\n灵土改造\n灵水改造\n深水改造[/color][/size]</EffectDesc>
+		<Buildings>
+			<li>FillLingSoil</li>
+			<li>FillLingWater</li>
+			<li>FillDepthWater</li>
+		</Buildings>
+	</Esoterica>
+
+</List></Esotericas>

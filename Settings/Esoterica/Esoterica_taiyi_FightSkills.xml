@@ -1,0 +1,38 @@
+<Esotericas><List>
+	<Esoterica Name="taiyidoufa">
+		<DisplayName>太一斗法</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>太一门古籍中所记载的战斗与治疗法术。</Desc>
+		<Hide>0</Hide>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<Exp>8000</Exp>
+		<GLevel>Dan1</GLevel>
+		<EffectDesc>[size=10][color=#D06508]\n习得太一门所有战斗和治疗法术[/color][/size]</EffectDesc>
+		<Skills>
+			<li>DamageSkill_1</li>
+			<li>DamageSkill_2</li>
+			<li>DamageSkill_3</li>
+			<li>DamageSkill_4</li>
+			<li>HealthSkill_Gong1_1</li>
+			<li>FabaoSkill_Gong3_1</li>
+			<li>DamageSkill_Gong4_1</li>
+			<li>SheildSkill_Gong4_1</li>
+			<li>HealthSkill_Gong4_1</li>
+			<li>HealthSkill_Gong9_1</li>
+			<li>DamageSkill_Gong7_1</li>
+			<li>FabaoSkill_Gong8_1</li>
+			<li>SkillSkill_Gong10_1</li>
+			<li>SheildSkill_Gong11_1</li>
+			
+			<li>HealthSkill_Gong1_2</li>
+			<li>FabaoSkill_Gong8_1</li>
+			<li>HealthSkill_Gong9_2</li>
+			<li>SkillSkill_Gong10_1</li>
+			<li>SheildSkill_Gong5_1</li>
+			
+		</Skills>
+	</Esoterica>
+</List></Esotericas>

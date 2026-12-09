@@ -1,0 +1,58 @@
+<ModifierDefs><List>
+
+	<Modifier Name="Zhen_ZhenEnginePower_taiyi" Type="Normal">
+		<DisplayName>阵法负荷能力+高级阵法</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_ZhenEnginePower" AddV="2"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="2"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="2"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="2"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="2"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="4"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="4"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="4"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="4"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="4"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="4"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="4"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="4"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="4"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="4"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="4"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="4"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="4"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="4"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="4"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="4"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="4"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="6"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="6"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="6"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="6"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="6"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="6"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="6"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="6"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="6"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="6"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="6"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="6"/>
+			<li Name="NpcFight_ZhenKeyPointNum" AddV="1"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="10"/>
+			<li Name="NpcFight_ZhenKeyPointNum" AddV="1"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="10"/>
+			<li Name="NpcFight_ZhenKeyPointNum" AddV="1"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="10"/>
+			<li Name="NpcFight_ZhenKeyPointNum" AddV="1"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="10"/>
+			<li Name="NpcFight_ZhenKeyPointNum" AddV="1"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="10"/>
+			<li Name="NpcFight_ZhenKeyPointNum" AddV="1"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="10"/>
+		</Properties>
+	</Modifier> 
+
+</List></ModifierDefs>

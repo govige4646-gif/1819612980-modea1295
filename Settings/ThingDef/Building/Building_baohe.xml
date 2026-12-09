@@ -1,0 +1,93 @@
+﻿<ThingDefs><List>
+  
+  <ThingDef Type="Building" Name="Building_baohe1">
+    <ThingName>太一宝盒</ThingName>
+    <Desc>太一门运用灵物打造而成的异次元宝盒，存放着宗门所有的宝物。</Desc>
+    <TexPath>Spr\baohe.png</TexPath>
+    <TexScale>1</TexScale>
+    <SelectAble>1</SelectAble>
+    <CastShadow>1</CastShadow>
+    <BlockLight>1</BlockLight>
+    
+    <Collider>
+      <!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+      <Data>
+        [1,1,1],
+        [1,1,1],
+		[0,4,0],
+      </Data>
+      <Offset>
+        <y>-0.45</y>
+        <x>0.98</x>
+      </Offset>
+    </Collider>
+    
+    <Building>
+	    <BePackage>1</BePackage>
+		<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+		<CanMakeRoom>0</CanMakeRoom>
+		<WorkAnimation>produce</WorkAnimation>
+		<WorkTexPath>Spr\baohe.png</WorkTexPath>
+        <BeMade>
+        <WorkToMake>100</WorkToMake>
+        <Quality>0</Quality>
+        <StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+        </StuffCategories>
+        <CostStuffCount>20</CostStuffCount>
+        </BeMade>
+        <SnowRenderData>
+        <x>0</x>
+        <y>0</y>
+        <z>0</z>
+        </SnowRenderData>
+		<ProduceKind>Handwork</ProduceKind>
+		<Produces>
+			<Produce>
+				<ThingDef>Item_zhenpai</ThingDef>
+				<Display>镇派秘籍匣</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+			<ThingDef>Item_shijieditu</ThingDef>
+				<Display>世界地图匣</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+			<ThingDef>Item_Jianzhudaquan</ThingDef>
+				<Display>建筑大全匣</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+			<ThingDef>Item_taiyishengdian</ThingDef>
+				<Display>太一圣典匣</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+			<ThingDef>Item_benyuanzhenfa000</ThingDef>
+				<Display>本源真法匣</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+			<ThingDef>Item_niyuanzhenfa000</ThingDef>
+				<Display>逆源真法匣</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+			<ThingDef>Item_Cloudspace</ThingDef>
+				<Display>克劳德斯贝斯</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+			<ThingDef>Item_duangdada</ThingDef>
+				<Display>哒哒哒</Display>
+				<Count>1</Count>
+			</Produce>
+			
+		</Produces>
+    </Building>
+	
+  </ThingDef>	
+</List></ThingDefs>

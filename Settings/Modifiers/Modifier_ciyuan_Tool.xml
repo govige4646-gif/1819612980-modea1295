@@ -1,0 +1,18 @@
+<ModifierDefs><List>
+
+	<Modifier Name="ciyuan_circleprotect" Type="Normal">
+		<DisplayName>Defense On</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="ToleranceTMin" AddV="-100"/>
+			<li Name="ToleranceTMax" AddV="250"/>
+			<li Name="ComfyTMin" AddV="-50"/>
+			<li Name="ComfyTMax" AddV="125"/>
+		</Properties>
+	</Modifier> 
+
+</List></ModifierDefs>

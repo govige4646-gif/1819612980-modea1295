@@ -1,0 +1,55 @@
+<Esotericas><List>
+
+	<Esoterica Name="taiyifuluji">
+		<DisplayName>太一符箓集</DisplayName>
+		<Desc>太一门古籍中所记载的符箓大全。</Desc>
+		<Hide>0</Hide>
+		<Element>None</Element>
+		<GLevel>Qi</GLevel>
+		<Type>None</Type>
+		<Exp>500</Exp>
+		<EffectDesc>解锁太一门所有符箓画法。</EffectDesc>
+		<Spells>
+			<li>Spell_MindState2</li>
+			<li>Spell_SpeedOfMindStateCoefficientByMoods</li>
+			<li>Spell_DeepPracticeSpeedSpecialCoefficient2</li>
+			
+			<li>Spell_Fatigue</li>
+			<li>Spell_Nutrition</li>
+			<li>Spell_Nutrition1</li>
+			<li>Spell_Happy</li>
+			
+			<li>Spell_TempLow2</li>
+			<li>Spell_TempHigh2</li>
+			
+			<li>Spell_GlobalEfficiency</li>
+			<li>Spell_MadeQualityAddValue</li>
+			<li>Spell_Yield</li>
+			<li>Spell_Treatment</li>
+			
+			<li>Spell_Intelligence</li>
+			<li>Spell_Fight</li>
+			
+			<li>Spell_MoveSpeed2</li>
+			<li>Spell_RecoveryPower</li>
+			<li>Spell_VisionRadius</li>
+			
+			<li>Spell_WorldMapFlySpeed</li>
+			<li>Spell_FabaoMake_LingInheritRateAddV</li>
+			<li>Spell_DanMake_YieldAddP</li>
+			<li>Spell_MindState1</li>
+			<li>Spell_DeepPracticeSpeedSpecialCoefficient1</li>
+			
+			<li>Spell_FabaoMake_SuccessRateAddV</li>
+			<li>Spell_FabaoMake_LingInheritRateAddV</li>
+			<li>Spell_DanMake_SuccessRateAddV</li>
+			<li>Spell_DanMake_YieldAddP</li>
+			<li>Spell_LunHui_ShenShen</li>
+			
+			<li>Spell_Fu</li>
+			<li>Spell_Lu</li>
+			<li>Spell_Shou</li>
+		</Spells>
+	</Esoterica>
+
+</List></Esotericas>

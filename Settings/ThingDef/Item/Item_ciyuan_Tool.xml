@@ -1,0 +1,57 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="Item_woodbox" Parent="ToolBase">
+	
+	<ThingName>小木盒</ThingName>
+	<MaxStack>1</MaxStack>
+	<Rate>8</Rate>
+	<ElementKind>Mu</ElementKind>
+	<TexPath>Spr\woodbox.png</TexPath>
+	<Desc>一个看起来十分朴素的小木盒。</Desc>
+	<Flammability>
+		<Flammability>-1</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+	</Flammability>
+	
+	<Item Lable="Other">
+		<NotFengshuiItem>1</NotFengshuiItem>
+		<NotRandom>1</NotRandom>
+		<FabaoSuffix>盒</FabaoSuffix>
+	</Item>
+	<StoryBnts>
+			<li Name="打开" Desc="试着打开这个盒子" Story="Story_Item_woodbox" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+	</StoryBnts>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_circleprotect">
+	
+	<ThingName>破碎的手镯</ThingName>
+	<MaxStack>1</MaxStack>
+	<Beauty>10</Beauty>	
+	<Rate>10</Rate>
+	<TexPath>Spr\circleprotect.png</TexPath>
+	<Desc>一只表面有许多裂纹，貌似还缺了一块的金属手镯，内侧隐隐约约能看到刻着一个“墨”字。</Desc>
+	<Flammability>
+		<Flammability>-1</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+	</Flammability>
+	
+	<Item Kind="Equipment">
+		<NotFengshuiItem>1</NotFengshuiItem>
+		<NotRandom>1</NotRandom>
+		<FabaoSuffix>镯</FabaoSuffix>
+		<PhysicalLables>
+			<li>SmallThing</li>
+		</PhysicalLables>
+		<BeMade>
+			<Quality>100</Quality>
+		</BeMade> 
+		<Equip>
+			<ToolModifier>ciyuan_circleprotect</ToolModifier>
+		</Equip>
+	</Item>
+	</ThingDef>
+
+</List></ThingDefs>

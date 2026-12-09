@@ -1,0 +1,51 @@
+<ModifierDefs><List>
+
+	<Modifier Name="Dan_Lingboost" Type="Normal">
+		<DisplayName>金仙丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddV="8888"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Dan_Qingling" Type="Normal">
+		<DisplayName>清灵丹</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="BaseEmotionAddV" AddV="300"/>
+			<li Name="MindStateBaseValue" AddV="50"/>
+			<li Name="BaseEmotionAddV" AddV="200"/>
+			<li Name="SpeedOfMindStateCoefficient" AddP="-1"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="Dan_wuweiup" Type="Normal">
+		<DisplayName>五维数据up丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<BaseFive>10,10,10,10,10</BaseFive>
+		<EndModifier>Dan_wuweiup_D</EndModifier>
+		<Properties>
+			<li Name="MaxAge" AddV="-5"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="Dan_wuweiup_D" Type="Normal">
+		<DisplayName>五维数据up丹(debuff)</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MaxAge" AddV="-5"/>
+		</Properties>
+	</Modifier>
+	
+</List></ModifierDefs>
